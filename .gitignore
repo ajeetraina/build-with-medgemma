@@ -1,0 +1,7 @@
+__pycache__/
+# Full MedQA test split cache (re-downloaded by eval.py)
+data/medqa_test.json
+# Keep the blinding key private so public reviewers stay blind
+results/*/blinding_key.json
+# Local copy of the claude.ai dashboard page
+page/

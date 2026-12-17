@@ -1,0 +1,29 @@
+benchmark,what_it_tests,size,model,kind,score
+MedQA,US medical licensing exam (USMLE) style questions,4B,Gemma 3 4B,General,50.7
+MedQA,US medical licensing exam (USMLE) style questions,4B,MedGemma 4B,Medical,64.4
+MedQA,US medical licensing exam (USMLE) style questions,27B,Gemma 3 27B,General,74.9
+MedQA,US medical licensing exam (USMLE) style questions,27B,MedGemma 27B (text),Medical,87.7
+MedMCQA,Indian postgraduate medical entrance exam questions,4B,Gemma 3 4B,General,45.4
+MedMCQA,Indian postgraduate medical entrance exam questions,4B,MedGemma 4B,Medical,55.7
+MedMCQA,Indian postgraduate medical entrance exam questions,27B,Gemma 3 27B,General,62.6
+MedMCQA,Indian postgraduate medical entrance exam questions,27B,MedGemma 27B (text),Medical,74.2
+PubMedQA,Answering research questions from PubMed abstracts,4B,Gemma 3 4B,General,68.4
+PubMedQA,Answering research questions from PubMed abstracts,4B,MedGemma 4B,Medical,73.4
+PubMedQA,Answering research questions from PubMed abstracts,27B,Gemma 3 27B,General,73.4
+PubMedQA,Answering research questions from PubMed abstracts,27B,MedGemma 27B (text),Medical,76.8
+MMLU Med,Medical sections of the MMLU knowledge exam,4B,Gemma 3 4B,General,67.2
+MMLU Med,Medical sections of the MMLU knowledge exam,4B,MedGemma 4B,Medical,70.0
+MMLU Med,Medical sections of the MMLU knowledge exam,27B,Gemma 3 27B,General,83.3
+MMLU Med,Medical sections of the MMLU knowledge exam,27B,MedGemma 27B (text),Medical,87.0
+AfriMed-QA,African medical exam questions (25-question set),4B,Gemma 3 4B,General,48.0
+AfriMed-QA,African medical exam questions (25-question set),4B,MedGemma 4B,Medical,52.0
+AfriMed-QA,African medical exam questions (25-question set),27B,Gemma 3 27B,General,72.0
+AfriMed-QA,African medical exam questions (25-question set),27B,MedGemma 27B (text),Medical,84.0
+MedXpertQA,Very hard expert-level specialty questions,4B,Gemma 3 4B,General,11.6
+MedXpertQA,Very hard expert-level specialty questions,4B,MedGemma 4B,Medical,14.2
+MedXpertQA,Very hard expert-level specialty questions,27B,Gemma 3 27B,General,15.7
+MedXpertQA,Very hard expert-level specialty questions,27B,MedGemma 27B (text),Medical,25.7
+EHRQA,Questions about (synthetic) patient records,4B,Gemma 3 4B,General,70.9
+EHRQA,Questions about (synthetic) patient records,4B,MedGemma 4B,Medical,67.6
+EHRQA,Questions about (synthetic) patient records,27B,Gemma 3 27B,General,84.2
+EHRQA,Questions about (synthetic) patient records,27B,MedGemma 27B (text),Medical,86.3
